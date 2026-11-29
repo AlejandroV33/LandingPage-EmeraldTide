@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#081a1b">
+    <meta name="description" content="Sobrevive a un archipiélago hostil en Emerald Tide, un juego de acción en pixel art para navegador.">
+    <title>Emerald Tide | Sobrevive a la marea</title>
+    <link rel="icon" href="./art/cangrejo.png" type="image/png">
+    <link rel="stylesheet" href="./landing.css">
+    <script src="./landing.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#contenido">Ir al contenido</a>
+
+    <header class="site-header" id="inicio">
+        <div class="container header-inner">
+            <a class="brand" href="#inicio">
+                <span class="brand-mark" aria-hidden="true"></span>
+                <span>Emerald <strong>Tide</strong></span>
+            </a>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" hidden>
+                <span class="menu-icon" aria-hidden="true"></span>
+                <span>Menú</span>
+            </button>
+            <nav class="site-nav" id="site-nav" aria-label="Navegación principal">
+                <a href="#aventura">La aventura</a>
+                <a href="#bestiario">Bestiario</a>
+            </nav>
+            <a class="button button-small header-play" href="../index.html">
+                <span class="play-icon" aria-hidden="true"></span> Jugar
+            </a>
+        </div>
+    </header>
+
+    <main id="contenido" tabindex="-1">
+        <section class="hero" aria-labelledby="hero-title">
+            <picture class="hero-art" aria-hidden="true">
+                <source media="(max-width: 40.999rem)" srcset="./art/archipielago-movil.webp">
+                <img src="./art/archipielago.webp" width="1672" height="941" alt="" fetchpriority="high">
+            </picture>
+            <div class="container hero-inner">
+                <div class="hero-content">
+                    <p class="eyebrow"><span aria-hidden="true"></span> Acción y aventura en pixel art</p>
+                    <h1 id="hero-title">
+                        <img src="../art/emerald-tide-logo.webp" width="800" height="400" alt="Emerald Tide">
+                    </h1>
+                    <p class="hero-tagline">Cada isla es una batalla.</p>
+                    <p class="hero-description">Despiertas junto a los restos de tu bote. Entre tú y el camino a casa hay un archipiélago que tendrás que cruzar isla por isla.</p>
+                    <div class="hero-actions">
+                        <a class="button" href="../index.html"><span class="play-icon" aria-hidden="true"></span> Jugar ahora</a>
+                        <a class="button button-secondary" href="#aventura">Explorar el juego</a>
+                    </div>
+                    <p class="hero-note">Juega en el navegador con teclado y ratón.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section adventure" id="aventura" aria-labelledby="adventure-title" tabindex="-1">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow"><span aria-hidden="true"></span> La aventura</p>
+                    <h2 id="adventure-title">Una isla a la vez</h2>
+                    <p>Para llegar a la siguiente orilla tendrás que abrirte paso entre los enemigos y ganarte el favor del santuario.</p>
+                </div>
+
+                <div class="journey-grid">
+                    <article class="journey-card" data-terrain="sand">
+                        <img src="./art/combate.webp" width="576" height="300" alt="" loading="lazy" decoding="async">
+                        <div class="journey-copy">
+                            <h3>Despeja la isla</h3>
+                            <p>Esquiva embestidas, devuelve proyectiles y alterna entre espada, arco y cañón de coco.</p>
+                        </div>
+                    </article>
+                    <article class="journey-card" data-terrain="forest">
+                        <img src="./art/santuario.webp" width="576" height="300" alt="" loading="lazy" decoding="async">
+                        <div class="journey-copy">
+                            <h3>Visita el Santuario Tiki</h3>
+                            <p>Cuando caiga el último enemigo, el altar te ofrecerá una bendición. Elige cómo quieres afrontar la próxima batalla.</p>
+                        </div>
+                    </article>
+                    <article class="journey-card" data-terrain="water">
+                        <img src="./art/puente.webp" width="576" height="300" alt="" loading="lazy" decoding="async">
+                        <div class="journey-copy">
+                            <h3>Cruza con la marea baja</h3>
+                            <p>El agua se retira y deja al descubierto un puente de arena. Atraviésalo para descubrir qué te espera en la siguiente isla.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section bestiary" id="bestiario" aria-labelledby="bestiary-title" tabindex="-1">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow"><span aria-hidden="true"></span> Bestiario</p>
+                    <h2 id="bestiary-title">Habitantes del archipiélago</h2>
+                    <p>De la primera criatura que acecha en la playa al gigante de piedra que aguarda cada cinco islas.</p>
+                </div>
+
+                <div class="bestiary-explorer">
+                    <div class="creature-tabs" aria-label="Enemigos" hidden>
+                        <button type="button" id="tab-cangrejo" aria-controls="criatura-cangrejo">
+                            <img src="./art/cangrejo.png" width="24" height="22" alt=""> Cangrejo
+                        </button>
+                        <button type="button" id="tab-jabali" aria-controls="criatura-jabali">
+                            <img src="./art/jabali.png" width="24" height="24" alt=""> Jabalí
+                        </button>
+                        <button type="button" id="tab-totem" aria-controls="criatura-totem">
+                            <img src="./art/totem.png" width="24" height="28" alt=""> Tótem
+                        </button>
+                        <button type="button" id="tab-bruto" aria-controls="criatura-bruto">
+                            <img src="./art/bruto-tiki.png" width="34" height="34" alt=""> Bruto Tiki
+                        </button>
+                        <button type="button" id="tab-golem" aria-controls="criatura-golem">
+                            <img src="./art/golem.png" width="40" height="40" alt=""> Gólem
+                        </button>
+                    </div>
+                    <div class="creature-panels">
+                        <article class="creature-panel" id="criatura-cangrejo">
+                            <div class="creature-portrait" data-creature="crab"><img src="./art/cangrejo.png" width="24" height="22" alt=""></div>
+                            <div class="creature-copy">
+                                <p class="creature-habitat">Desde la isla 1</p>
+                                <h3>Cangrejo</h3>
+                                <p>Se acerca de lado a lado y dispara proyectiles que puedes devolverle si reaccionas a tiempo.</p>
+                            </div>
+                        </article>
+                        <article class="creature-panel" id="criatura-jabali">
+                            <div class="creature-portrait" data-creature="boar"><img src="./art/jabali.png" width="24" height="24" alt=""></div>
+                            <div class="creature-copy">
+                                <p class="creature-habitat">Desde la isla 2</p>
+                                <h3>Jabalí</h3>
+                                <p>Se detiene un instante antes de embestir. Esa pausa es tu oportunidad para apartarte.</p>
+                            </div>
+                        </article>
+                        <article class="creature-panel" id="criatura-totem">
+                            <div class="creature-portrait" data-creature="totem"><img src="./art/totem.png" width="24" height="28" alt=""></div>
+                            <div class="creature-copy">
+                                <p class="creature-habitat">Desde la isla 3</p>
+                                <h3>Tótem</h3>
+                                <p>Avanza despacio y llena la arena con ráfagas circulares. Algunos de sus disparos se pueden reflejar.</p>
+                            </div>
+                        </article>
+                        <article class="creature-panel" id="criatura-bruto">
+                            <div class="creature-portrait" data-creature="brute"><img src="./art/bruto-tiki.png" width="34" height="34" alt=""></div>
+                            <div class="creature-copy">
+                                <p class="creature-habitat">Desde la isla 3</p>
+                                <h3>Bruto Tiki</h3>
+                                <p>Dispara en abanico y resiste varios golpes. Si aparece un círculo rojo a sus pies, aléjate antes de que golpee el suelo.</p>
+                            </div>
+                        </article>
+                        <article class="creature-panel" id="criatura-golem">
+                            <div class="creature-portrait" data-creature="golem"><img src="./art/golem.png" width="40" height="40" alt=""></div>
+                            <div class="creature-copy">
+                                <p class="creature-habitat">Cada cinco islas</p>
+                                <h3>Gólem</h3>
+                                <p>Un gigante de piedra que te persigue por la arena mientras dispara ráfagas de cinco proyectiles.</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="embark" aria-labelledby="embark-title">
+            <div class="container embark-inner">
+                <h2 id="embark-title">¿Hasta qué isla llegarás?</h2>
+                <a class="button" href="../index.html"><span class="play-icon" aria-hidden="true"></span> Iniciar expedición</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <a class="brand" href="#inicio">
+                <span class="brand-mark" aria-hidden="true"></span>
+                <span>Emerald <strong>Tide</strong></span>
+            </a>
+            <a class="back-link" href="#inicio">Volver al inicio</a>
+        </div>
+    </footer>
+</body>
+</html>
